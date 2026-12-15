@@ -1,0 +1,35 @@
+<svg width="780" height="200" viewBox="0 0 780 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bd" x1="0" y1="0" x2="780" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00d9ff"/>
+      <stop offset="0.5" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#ff7b72"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="778" height="198" rx="14" fill="#0d1117" stroke="url(#bd)" stroke-width="2"/>
+  <text x="40" y="48" fill="#00d9ff" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">📊 GitHub Stats — @abedihamid257-afk</text>
+
+  <circle cx="70" cy="86" r="6" fill="#00d9ff"/>
+  <text x="95" y="98" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">24</text>
+  <text x="95" y="120" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Public Repos</text>
+
+  <circle cx="300" cy="86" r="6" fill="#ffd700"/>
+  <text x="325" y="98" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">6</text>
+  <text x="325" y="120" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Stars Earned</text>
+
+  <circle cx="520" cy="86" r="6" fill="#7c3aed"/>
+  <text x="545" y="98" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">4</text>
+  <text x="545" y="120" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="500">Languages</text>
+
+  <text x="40" y="155" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="1">TOP LANGUAGES</text>
+  <rect x="40" y="166" width="440" height="16" rx="8" fill="#e34c26"/>
+  <rect x="480" y="166" width="95" height="16" rx="0" fill="#f1e05a"/>
+  <rect x="575" y="166" width="64" height="16" rx="0" fill="#563d7c"/>
+  <rect x="639" y="166" width="40" height="16" rx="0" fill="#4F5D95"/>
+  <rect x="679" y="166" width="61" height="16" rx="8" fill="#21262d"/>
+  <text x="240" y="178" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">HTML 64%</text>
+  <text x="527" y="178" fill="#0d1117" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">JS 14%</text>
+  <text x="607" y="178" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">CSS</text>
+  <text x="659" y="178" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">PHP</text>
+  <text x="709" y="178" fill="#8b949e" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">•••</text>
+</svg>
