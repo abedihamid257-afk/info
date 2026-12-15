@@ -4,7 +4,7 @@
 
 ### سلام! من **ماهان** هستم 👋
 
-*طراح سایت و کدنویس — عاشق گیمینگ 🎮*
+*طراح سایت و کدنویس پایتون 🐍*
 
 <a href="https://github.com/abedihamid257-afk">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=520&height=45&lines=Full-Stack+Developer+%F0%9F%92%BB;Always+Learning+%F0%9F%8C%B1;Building+Cool+Things+%F0%9F%9A%80" alt="typing" />
@@ -16,7 +16,8 @@
 
 ## 🧑‍💻 درباره من
 
-- 🎨 **طراحی سایت و کدنویسی** — از صفر تا انتشار
+- 🐍 **کدنویس پایتون** — عاشق اتوماسیون و ساخت ابزار
+- 🎨 **طراحی سایت** — از صفر تا انتشار
 - 🎮 **گیمینگ** — وقتی کد نمی‌زنم، در حال گیم هستم!
 - 🌱 **در حال یادگیری** — همیشه یه چیز جدید برای کشف کردن هست
 - 🚀 **هدفم** ساختن چیزهایی هست که آدم‌ها ازشون لذت ببرن
@@ -27,7 +28,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,git,github,vscode,figma&theme=dark&perline=8" alt="skills" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,php,git,github,vscode,figma&theme=dark&perline=9" alt="skills" />
 
 </div>
 
